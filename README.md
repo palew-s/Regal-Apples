@@ -206,7 +206,6 @@ treasurePool = [
 - 激流二段跳为纯客户端规则，不要求手持三叉戟、不消耗物品。
 - 海之眷顾额外池为服务端本地配置，不随客户端同步。
 - 原版海之眷顾（鱼竿实际附魔）与注魔海之眷顾是两套独立效果，可同时结算。
-- 客户端 UI、音效与真实按键链路尚未做完整人工实机验收，欢迎在 Issues 反馈。
 
 ---
 
@@ -225,16 +224,3 @@ treasurePool = [
 ## 许可证
 
 本项目采用 **MIT** 许可证，详见 `LICENSE` 文件。
-```
-
-### 更新到 GitHub
-
-覆盖保存后，在 `E:\dsh_work\RegalApples` 里执行：
-
-```powershell
-git add README.md
-git commit -m "Fix README license wording"
-git push
-```
-
-这样 GitHub 主页和 Release 就彻底统一成 MIT、无残留旧文案了。
