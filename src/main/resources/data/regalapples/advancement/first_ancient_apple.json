@@ -1,0 +1,35 @@
+{
+  "parent": "regalapples:root",
+  "criteria": {
+    "has_ancient_apple": {
+      "conditions": {
+        "items": [
+          {
+            "items": "regalapples:regal_golden_apple"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "regalapples:regal_golden_apple"
+    },
+    "title": {
+      "translate": "advancements.regalapples.first_ancient_apple.title"
+    },
+    "description": {
+      "translate": "advancements.regalapples.first_ancient_apple.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "requirements": [
+    [
+      "has_ancient_apple"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

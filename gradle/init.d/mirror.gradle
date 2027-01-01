@@ -1,0 +1,12 @@
+allprojects {
+    repositories.all { repo ->
+        if (repo instanceof org.gradle.api.artifacts.repositories.MavenArtifactRepository) {
+            def u = repo.url.toString()
+            if (u.startsWith('https://maven.neoforged.net/releases')) {
+                repo.url = uri('https://neoforged.forgecdn.net/releases')
+            } else if (u.startsWith('https://maven.neoforged.net/mojang-meta')) {
+                repo.url = uri('https://neoforged.forgecdn.net/mojang-meta')
+            }
+        }
+    }
+}

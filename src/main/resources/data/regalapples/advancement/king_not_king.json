@@ -1,0 +1,29 @@
+{
+  "parent": "regalapples:root",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "regalapples:immortal_regal_golden_apple"
+    },
+    "title": {
+      "translate": "advancements.regalapples.king_not_king.title"
+    },
+    "description": {
+      "translate": "advancements.regalapples.king_not_king.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

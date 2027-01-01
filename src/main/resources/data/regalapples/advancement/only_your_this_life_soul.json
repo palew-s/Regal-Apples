@@ -1,0 +1,29 @@
+{
+  "parent": "regalapples:root",
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "regalapples:regal_golden_apple"
+    },
+    "title": {
+      "translate": "advancements.regalapples.only_your_this_life_soul.title"
+    },
+    "description": {
+      "translate": "advancements.regalapples.only_your_this_life_soul.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

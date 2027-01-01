@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "regalapples:gui/advancements/backgrounds/regal",
+    "description": {
+      "translate": "advancements.regalapples.root.description"
+    },
+    "icon": {
+      "id": "regalapples:regal_golden_apple"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.regalapples.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "tick"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

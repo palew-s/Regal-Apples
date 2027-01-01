@@ -1,0 +1,29 @@
+# Regal Apples - mod metadata. Placeholders are expanded by Gradle.
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="Regal Apples contributors"
+description='''
+Adds the old enchanted golden apple, apple infusion buffs, the Small Bite
+enchantment, the Immortal Golden Apple, curse infusions and related advancements.
+'''
+
+[[mixins]]
+config="regalapples.mixins.json"
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
